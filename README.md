@@ -17,7 +17,7 @@ The shared guestbook uses Supabase for its shared notes. The HTML contains the p
 
 ## Hosting check
 
-Publish the repository root on the `main` branch in GitHub Pages. Keep `index.html`, `404.html`, `404.css`, `404.js`, and `404-character.png` together at that root. The home route is a blank page with a link back to `404.html`, which GitHub Pages also serves for missing paths. The project-site base path is `/the-last-transmission-404/`, and the page adjusts its asset and Home links for that path.
+Publish the repository root on the `main` branch in GitHub Pages. Keep `index.html`, `home.html`, `404.html`, `404.css`, `404.js`, and `404-character.png` together at that root. The page's Home controls open the blank `home.html` page, which has a link back to `404.html`; GitHub Pages also serves `404.html` for missing paths. The project-site base path is `/the-last-transmission-404/`, and the page adjusts its asset and Home links for that path.
 
 ## Credits and disclosure
 
