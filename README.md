@@ -4,7 +4,7 @@ A static, interactive 404 experience for the haX.baby Hackathon. The page turns 
 
 ## Run locally
 
-For local testing, run `python -m http.server 8000` in this folder, then visit `http://localhost:8000/`. The root redirects to `404.html`; `home.html` is a white return page with a link back to the transmission.
+For local testing, run `python -m http.server 8000` in this folder, then visit `http://localhost:8000/`. The root and `home.html` are blank white pages; `404.html` is the interactive missing-page experience.
 
 The shared guestbook uses Supabase for its shared notes. The HTML contains the project URL and browser-safe publishable key. The SQL file is included so the table and permissions can be reproduced.
 
@@ -17,7 +17,7 @@ The shared guestbook uses Supabase for its shared notes. The HTML contains the p
 
 ## Hosting check
 
-Publish the repository root on the `main` branch in GitHub Pages. Keep `index.html`, `home.html`, `404.html`, `404.css`, `404.js`, and `404-character.png` together at that root. `index.html` redirects visitors to the 404 experience. The page's Home controls open `home.html`, where visitors can return to `404.html`; GitHub Pages also serves `404.html` for missing paths. The project-site base path is `/the-last-transmission-404/`, and the page adjusts its asset and Home links for that path.
+Publish the repository root on the `main` branch in GitHub Pages. Keep `index.html`, `home.html`, `404.html`, `404.css`, `404.js`, and `404-character.png` together at that root. The root and `home.html` are intentionally blank; the page's Home controls open `home.html`. GitHub Pages serves `404.html` for missing paths. The project-site base path is `/the-last-transmission-404/`, and the 404 page adjusts its asset and Home links for that path.
 
 ## Credits and disclosure
 
