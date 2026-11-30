@@ -21,8 +21,8 @@ Publish the repository root on the `main` branch in GitHub Pages. Keep `index.ht
 
 ## Credits and disclosure
 
-- Built by Harshi as a solo project.
-- AI tools used: ChatGPT supported design and implementation discussions; OpenAI Codex assisted with code editing and review; Gemini supported visual-reference exploration and ideas; V-I-D-A and Manus were used for prompting and idea generation.
+- Built by Harshitha as a solo project.
+- AI tools used: ChatGPT supported design and implementation discussions; OpenAI Codex assisted with code editing and review; Gemini supported visual-reference exploration and ideas; VIDA and Manus were used for prompting and idea generation. GitHub Copilot assisted with preparing and pushing the repository files to GitHub.
 - Supabase provides the hosted database and REST API for the shared guestbook; it is a project service, not an AI tool or bundled asset.
 - The page uses separate HTML, CSS, and JavaScript files, plus SVG and browser-generated audio; it does not load third-party font, audio, or JavaScript library files. The character image is a locally bundled asset. Visual references supplied by the author informed the art direction.
 

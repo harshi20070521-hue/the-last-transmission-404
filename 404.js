@@ -132,9 +132,11 @@
         towerInterrupted=true;
         const keys=['characterWhisperOne','characterWhisperTwo','characterWhisperThree'];
         announceTransmission(keys[characterTapCount++%keys.length]);
+        characterButton.classList.remove('character-replied');
+        void characterButton.offsetWidth;
         characterButton.classList.add('character-replied');
         clearTimeout(characterGlowTimer);
-        characterGlowTimer=window.setTimeout(()=>characterButton.classList.remove('character-replied'),650);
+        characterGlowTimer=window.setTimeout(()=>characterButton.classList.remove('character-replied'),1150);
       }
       beaconHotspot.addEventListener('click',interruptFromTower);
       characterButton.addEventListener('click',answerFromCharacter);
