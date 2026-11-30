@@ -65,7 +65,7 @@
         <button class="toolbar-button" id="soundToggle" type="button" aria-pressed="false" data-i18n="audioOff">Audio: Off</button>
         <button class="toolbar-button" id="motionToggle" type="button" aria-pressed="false" data-i18n="motionNormal">Motion: Normal</button>
         <button class="toolbar-button language-toggle" id="languageToggle" type="button" aria-label="Change language">EN</button>
-        <a class="top-home" id="topHome" href="home.html?v=2083cb6" data-i18n="topHome">Return Home</a>
+        <a class="top-home" id="topHome" href="home.html" onclick="this.href='home.html?v='+Date.now()" data-i18n="topHome">Return Home</a>
       </nav>
     </header>
     <main class="layout">
@@ -81,7 +81,7 @@
           </button>
           <figcaption class="character-prompt" data-i18n="characterPrompt">Touch the signal bearer</figcaption>
         </figure>
-        <a class="home-link" id="homeLink" href="home.html?v=2083cb6" data-i18n="homeLink">Return to the station’s home frequency&nbsp; ↗</a>
+        <a class="home-link" id="homeLink" href="home.html" onclick="this.href='home.html?v='+Date.now()" data-i18n="homeLink">Return to the station’s home frequency&nbsp; ↗</a>
         <div class="tower-message" id="towerMessage" role="status" aria-live="polite" hidden></div>
       </section>
       </div>
@@ -172,7 +172,7 @@
     <section class="credits" aria-labelledby="creditsTitle"><h2 id="creditsTitle" data-i18n="creditsTitle">Credits &amp; tools</h2><p data-i18n="creditsText">Solo project by Harshi. ChatGPT: design and implementation discussions; Codex: code edits and review; Gemini: visual references and ideas; V-I-D-A and Manus: prompts and idea generation. Supabase stores the shared guestbook. Artwork uses inline SVG/CSS and audio is synthesized in the browser; no external art, font, or audio files are used.</p></section>
   </div>
   <div class="sr-only" id="live" role="status" aria-live="polite"></div>
-  <script src="404.js?v=2" defer></script>
+  <script src="404.js?v=3" defer></script>
 </body>
 </html>
 
