@@ -12,6 +12,9 @@ Turn a missing-page dead end into an original, memorable detour. The page must e
 
 The project follows the **Haunted** world. At Array N-7, one radio receiver is still listening after the station went quiet. The visitor can search the dial for the last carrier and uncover the operator’s message.
 
+## story
+The Quiet Array is a forgotten radio station in the Haunted world. Each missing URL is a lost frequency, and at Array N-7, one receiver still carries fragments from the night operator. Visitors tune the dial to recover the final transmission and discover that the operator left the signal on to help the next lost traveler find a way home. I built the experience solo with HTML, CSS, and JavaScript, with Supabase powering the shared guestbook.
+
 ## What visitors can do
 
 - Tune a longwave receiver to find three recorded signal fragments.
